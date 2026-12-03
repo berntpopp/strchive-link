@@ -37,3 +37,12 @@ def test_production_application_uses_a_persistent_restart_policy() -> None:
     production = (ROOT / "docker" / "docker-compose.prod.yml").read_text(encoding="utf-8")
 
     assert "    restart: unless-stopped" in production
+
+
+def test_npm_overlay_declares_allowed_origins() -> None:
+    """NPM overlay must allow the public origin for browser MCP clients."""
+    compose = yaml.safe_load(
+        (ROOT / "docker" / "docker-compose.npm.yml").read_text(encoding="utf-8")
+    )
+    env = compose["services"]["strchive_link"]["environment"]
+    assert 'STRCHIVE_LINK_ALLOWED_ORIGINS=["https://strchive-link.genefoundry.org"]' in env

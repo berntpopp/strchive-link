@@ -24,6 +24,7 @@ services:
       - STRCHIVE_LINK_TRANSPORT=unified
       - STRCHIVE_LINK_MCP_PATH=/mcp
       - 'STRCHIVE_LINK_ALLOWED_HOSTS=["localhost","127.0.0.1","::1","strchive-link.genefoundry.org"]'
+      - 'STRCHIVE_LINK_ALLOWED_ORIGINS=["https://strchive-link.genefoundry.org"]'
       - STRCHIVE_LINK_LOG_LEVEL=${LOG_LEVEL_API:-INFO}
       - STRCHIVE_LINK_LOG_FORMAT=json
     healthcheck:

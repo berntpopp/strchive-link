@@ -6,6 +6,13 @@ All notable changes to strchive-link are documented here. The format follows
 
 ## [Unreleased]
 
+## [0.4.2] - 2026-12-03
+
+### Changed
+
+- Added explicit `STRCHIVE_LINK_ALLOWED_ORIGINS` (`https://strchive-link.genefoundry.org`) in `docker/docker-compose.npm.yml` and updated loopback compose tests.
+- Updated vendored conformance checks for RFC 3339 UTC-Z timestamps, split CI static checks (`lint-all`) from coverage runs, pinned `uv` cache/version in the conformance workflow, and added workflow timeouts in `security.yml`.
+
 ## [0.4.1] - 2026-11-26
 
 ### Fixed
