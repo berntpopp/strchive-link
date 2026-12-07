@@ -6,6 +6,15 @@ All notable changes to strchive-link are documented here. The format follows
 
 ## [Unreleased]
 
+## [0.4.3] - 2026-12-07
+
+### Changed
+
+- Refreshed `python:3.14-slim` container base image to `sha256:f57c4c23b985`.
+- Bumped runtime Python dependencies (`python-dependencies` group).
+- Pinned `container-release.yml` to `genefoundry-router` `v0.16.2`, enforced least-privilege workflow permissions, and bumped GitHub Actions.
+- Refreshed `CITATION.cff` metadata and release version.
+
 ## [0.4.2] - 2026-12-03
 
 ### Changed
