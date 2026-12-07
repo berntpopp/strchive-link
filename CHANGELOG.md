@@ -14,6 +14,7 @@ All notable changes to strchive-link are documented here. The format follows
 - Bumped runtime Python dependencies (`python-dependencies` group).
 - Pinned `container-release.yml` to `genefoundry-router` `v0.16.2`, enforced least-privilege workflow permissions, and bumped GitHub Actions.
 - Refreshed `CITATION.cff` metadata and release version.
+- Aligned `docker/docker-compose.npm.yml` with Deploy Contract Standard v1 (C3 `${GF_IMAGE:-${STRCHIVE_LINK_IMAGE}}`, C6 external proxy network only for single-service stack).
 
 ## [0.4.2] - 2026-12-03
 
