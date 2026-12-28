@@ -1,10 +1,11 @@
 """The pinned STRchive snapshot: fetch, verify, validate, index, search, compare.
 
-STRchive publishes no tagged releases, so the snapshot is pinned to an exact upstream
-commit AND the SHA-256 of ``data/STRchive-loci.json`` at that commit. The downloaded file
-is untrusted input: its digest must match the pin, and every record is validated against
-the field grammar below before any of it is served. Bumping the pin is a code change
-(update both constants + the test fixture) and therefore a reviewed release.
+The snapshot is pinned to an exact upstream commit AND the SHA-256 of
+``data/STRchive-loci.json`` at that commit (rather than a mutable tag or branch). The
+downloaded file is untrusted input: its digest must match the pin, and every record is
+validated against the field grammar below before any of it is served. Bumping the pin is
+a code change (update the pin constants + the test fixture) and therefore a reviewed
+release.
 """
 
 from __future__ import annotations
@@ -26,9 +27,9 @@ from strchive_link.exceptions import (
     NotFoundError,
 )
 
-PINNED_COMMIT = "e964fa88df3b2189ee478cbd6eaad15bb28e3a0a"
-PINNED_COMMIT_DATE = "2026-10-08"
-PINNED_SHA256 = "16301ecb00239f0e3c684913aefc2f48c6f5a7c2a481958aab4db55d282bca86"
+PINNED_COMMIT = "b81cf49d6eba5a45da64184be1b27fdacc2a0591"
+PINNED_COMMIT_DATE = "2026-12-23"
+PINNED_SHA256 = "c71c5c8d4b4c1f83d95f855b6b4def44bee305c176edac7b7a4ccae7e244903a"
 SOURCE_URL = (
     f"https://raw.githubusercontent.com/dashnowlab/STRchive/{PINNED_COMMIT}/data/STRchive-loci.json"
 )

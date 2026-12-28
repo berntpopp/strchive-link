@@ -4,13 +4,14 @@
 
 [STRchive](https://strchive.org) curates tandem-repeat disease loci in one JSON file,
 `data/STRchive-loci.json` in [dashnowlab/STRchive](https://github.com/dashnowlab/STRchive).
-STRchive publishes no tagged releases, so this server pins:
+For immutability, this server pins the exact commit and file digest rather than a mutable tag:
 
 | | |
 |---|---|
-| Commit | `e964fa88df3b2189ee478cbd6eaad15bb28e3a0a` (2026-10-08) |
-| File SHA-256 | `16301ecb00239f0e3c684913aefc2f48c6f5a7c2a481958aab4db55d282bca86` |
-| Loci | 82 |
+| Release | `v2.31.0` |
+| Commit | `b81cf49d6eba5a45da64184be1b27fdacc2a0591` (2026-12-23) |
+| File SHA-256 | `c71c5c8d4b4c1f83d95f855b6b4def44bee305c176edac7b7a4ccae7e244903a` |
+| Loci | 83 |
 
 The pin lives in `strchive_link/catalog.py` (`PINNED_COMMIT`, `PINNED_SHA256`).
 

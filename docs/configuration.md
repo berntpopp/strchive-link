@@ -36,7 +36,7 @@ commit and SHA-256 — see [Data](data.md). Whatever its origin, the bytes must 
 | `STRCHIVE_LINK_DATA__EXPECTED_SHA256` | the pinned digest | Digest the file must match. Change only together with `SOURCE_URL`. |
 | `STRCHIVE_LINK_DATA__LOCAL_PATH` | unset | Load this local copy instead of downloading (air-gapped hosts; still digest-verified). |
 | `STRCHIVE_LINK_DATA__DOWNLOAD_TIMEOUT` | `60.0` | HTTP timeout (s) for the download. |
-| `STRCHIVE_LINK_DATA__MAX_DOWNLOAD_BYTES` | `8388608` (8 MiB) | **Download-size cap**; the pinned file is ~526 KB. |
+| `STRCHIVE_LINK_DATA__MAX_DOWNLOAD_BYTES` | `8388608` (8 MiB) | **Download-size cap**; the pinned file is ~534 KB. |
 
 ## The Host / Origin / CORS boundary
 

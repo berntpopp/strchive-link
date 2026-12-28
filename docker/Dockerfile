@@ -145,7 +145,7 @@ USER 10001:10001
 
 EXPOSE 8000
 
-# Stateless: the pinned STRchive snapshot (~526 KB) is fetched and digest-verified
+# Stateless: the pinned STRchive snapshot (~534 KB) is fetched and digest-verified
 # into memory at startup; no volume, nothing written outside the /tmp tmpfs.
 HEALTHCHECK --interval=30s --timeout=10s --retries=3 --start-period=30s \
     CMD curl -f http://127.0.0.1:8000/health || exit 1
