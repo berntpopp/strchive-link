@@ -50,7 +50,7 @@ RFC1), the motif identity decides the category, not the length.
 - **Ranges** are closed `[min, max]` intervals in **repeat units** (motif copies), exactly
   as STRchive states them. A category the source does not state is
   `{"min": null, "max": null, "status": "not_stated_by_source"}`. Overlapping or adjacent
-  ranges (e.g. ATXN8OS benign 15–50 and intermediate 50–70) are kept as stated, so
+  ranges (e.g. ATXN10 intermediate 33–850 and pathogenic 800–4500) are kept as stated, so
   `compare_repeat_length` can match more than one category.
 - **Coordinates** are BED-style (0-based start, half-open end) for hg38, hg19 and T2T, as
   published. They are never lifted over between assemblies.

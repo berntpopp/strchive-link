@@ -24,7 +24,7 @@ async def test_local_path_is_loaded_and_cached(monkeypatch: pytest.MonkeyPatch) 
     monkeypatch.setattr(adapters.settings.data, "local_path", FIXTURE)
     try:
         first = await adapters.get_catalog()
-        assert len(first.loci) == 82
+        assert len(first.loci) == 83
         assert await adapters.get_catalog() is first
         assert adapters.peek_catalog() is first
     finally:
@@ -39,7 +39,7 @@ async def test_failed_load_is_not_cached(monkeypatch: pytest.MonkeyPatch, tmp_pa
     assert adapters.peek_catalog() is None
     monkeypatch.setattr(adapters.settings.data, "local_path", FIXTURE)
     try:
-        assert len((await adapters.get_catalog()).loci) == 82
+        assert len((await adapters.get_catalog()).loci) == 83
     finally:
         adapters.set_catalog(None)
 

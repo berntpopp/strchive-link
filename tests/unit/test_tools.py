@@ -147,8 +147,8 @@ async def test_compare_negative_count_is_invalid_input(facade: Any, structured: 
 async def test_diagnostics_reports_pin(facade: Any, structured: Any) -> None:
     env = await _call(facade, structured, "get_diagnostics", {})
     assert env["data_available"] is True
-    assert env["locus_count"] == 82
-    assert env["source"]["commit"] == "e964fa88df3b2189ee478cbd6eaad15bb28e3a0a"
+    assert env["locus_count"] == 83
+    assert env["source"]["commit"] == "b81cf49d6eba5a45da64184be1b27fdacc2a0591"
     assert env["source"]["sha256"] == env["source"]["expected_sha256"]
 
 

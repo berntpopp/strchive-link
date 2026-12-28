@@ -37,9 +37,10 @@ def test_pinned_fixture_matches_pinned_digest() -> None:
     assert hashlib.sha256(FIXTURE.read_bytes()).hexdigest() == PINNED_SHA256
 
 
-def test_parses_all_82_loci(catalog: Catalog) -> None:
-    assert len(catalog.loci) == 82
+def test_parses_all_83_loci(catalog: Catalog) -> None:
+    assert len(catalog.loci) == 83
     assert catalog.sha256 == PINNED_SHA256
+    assert catalog.get("BIN1").id == "MSA_BIN1"
 
 
 def test_digest_mismatch_is_rejected() -> None:
@@ -136,7 +137,7 @@ def test_search_disease_text_finds_ataxias(catalog: Catalog) -> None:
 
 
 def test_search_without_query_returns_everything(catalog: Catalog) -> None:
-    assert len(catalog.search(None)) == 82
+    assert len(catalog.search(None)) == 83
 
 
 def test_compare_htt_38_is_pathogenic_only(catalog: Catalog) -> None:
@@ -146,9 +147,9 @@ def test_compare_htt_38_is_pathogenic_only(catalog: Catalog) -> None:
 
 
 def test_compare_keeps_overlapping_source_ranges(catalog: Catalog) -> None:
-    # ATXN8OS: benign 15-50 and intermediate 50-70 overlap at 50, as STRchive states.
-    result = compare_length(catalog.get("ATXN8OS"), 50)
-    assert result["matching_categories"] == ["benign", "intermediate"]
+    # ATXN10: intermediate 33-850 and pathogenic 800-4500 overlap at 800-850, as STRchive states.
+    result = compare_length(catalog.get("ATXN10"), 800)
+    assert result["matching_categories"] == ["intermediate", "pathogenic"]
 
 
 def test_compare_missing_intermediate_is_explicit(catalog: Catalog) -> None:
@@ -174,7 +175,7 @@ def test_compare_rejects_negative_length(catalog: Catalog) -> None:
 async def test_fetch_verifies_digest() -> None:
     respx.get(SOURCE_URL).mock(return_value=httpx.Response(200, content=FIXTURE.read_bytes()))
     cat = await fetch_catalog(SOURCE_URL, PINNED_SHA256, timeout=5, max_bytes=8 << 20)
-    assert len(cat.loci) == 82
+    assert len(cat.loci) == 83
 
 
 @respx.mock

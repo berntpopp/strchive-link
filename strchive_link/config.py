@@ -36,7 +36,7 @@ class StrchiveDataConfig(BaseModel):
     max_download_bytes: int = Field(
         default=8 << 20,
         gt=0,
-        description="Size cap; the pinned file is ~526 KB.",
+        description="Size cap; the pinned file is ~534 KB.",
     )
 
 

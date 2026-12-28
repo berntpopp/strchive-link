@@ -7,7 +7,7 @@ make docker-logs        # follow logs
 make docker-down        # stop
 ```
 
-The container is stateless: at startup it downloads the pinned STRchive file (~526 KB)
+The container is stateless: at startup it downloads the pinned STRchive file (~534 KB)
 from `raw.githubusercontent.com`, verifies its SHA-256, and keeps it in memory. There is
 no volume and no refresh job; a new snapshot ships as a new image release.
 

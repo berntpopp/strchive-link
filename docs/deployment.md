@@ -1,7 +1,7 @@
 # Deployment
 
 `strchive-link` is a stateless container. At startup it downloads the pinned
-`data/STRchive-loci.json` (~526 KB) from `raw.githubusercontent.com`, verifies its SHA-256,
+`data/STRchive-loci.json` (~534 KB) from `raw.githubusercontent.com`, verifies its SHA-256,
 validates every record, and serves from memory. There is no volume and no refresh job: a
 new STRchive snapshot is a reviewed pin bump and a new release ([Data](data.md)).
 
