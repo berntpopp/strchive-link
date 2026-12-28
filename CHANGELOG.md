@@ -6,14 +6,7 @@ All notable changes to strchive-link are documented here. The format follows
 
 ## [Unreleased]
 
-### Changed
-
-- Updated the pinned STRchive snapshot (`data/STRchive-loci.json`) from `v2.28.0`
-  (`e964fa8`, 2026-10-08, 82 loci) to `v2.31.0` (`b81cf49`, 2026-12-23, 83 loci, SHA-256
-  `c71c5c8d…903a`), adding `MSA_BIN1`, computed `ref_copies`, and upstream range/interruption
-  fixes.
-
-## [0.4.4] - 2026-12-23
+## [0.4.4] - 2026-12-28
 
 ### Fixed
 
@@ -21,6 +14,10 @@ All notable changes to strchive-link are documented here. The format follows
 
 ### Changed
 
+- Updated the pinned STRchive snapshot (`data/STRchive-loci.json`) from `v2.28.0`
+  (`e964fa8`, 2026-10-08, 82 loci) to `v2.31.0` (`b81cf49`, 2026-12-23, 83 loci, SHA-256
+  `c71c5c8d…903a`), adding `MSA_BIN1`, computed `ref_copies`, and upstream range/interruption
+  fixes.
 - Upgrade the locked dependency set (`fastapi` 0.168, `fastmcp` 4.2.11, `mcp` 2.4, `uvicorn` 0.58, `ruff` 0.17.8, `mypy` 2.5) and `github/codeql-action` 4.39.6.
 - The container security workflow has a job timeout.
 
